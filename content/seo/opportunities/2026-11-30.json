@@ -1,0 +1,12 @@
+{
+  "generatedAt": "2026-11-30T10:48:12.437Z",
+  "currentSnapshot": "content/seo/snapshots/2026-11-30.json",
+  "previousSnapshot": "content/seo/snapshots/2026-11-23.json",
+  "criteria": {
+    "minImpressions": 30,
+    "minGrowthRate": 0.3,
+    "minClicksGrowth": 2
+  },
+  "count": 0,
+  "opportunities": []
+}
