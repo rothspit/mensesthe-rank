@@ -1,0 +1,123 @@
+{
+  "generatedAt": "2026-12-07T10:45:00.048Z",
+  "currentSnapshot": "content/seo/snapshots/2026-12-07.json",
+  "previousSnapshot": "content/seo/snapshots/2026-11-30.json",
+  "criteria": {
+    "minImpressions": 30,
+    "minGrowthRate": 0.3,
+    "minClicksGrowth": 2
+  },
+  "count": 3,
+  "opportunities": [
+    {
+      "query": "あむ エース 博多 メンエス",
+      "current": {
+        "clicks": 0,
+        "impressions": 42,
+        "ctr": 0,
+        "position": 7.523809523809524
+      },
+      "previous": null,
+      "impressionsGrowthRate": 1,
+      "clicksDelta": 0,
+      "positionOpportunity": false,
+      "rising": true,
+      "score": 94.2,
+      "type": "area",
+      "area": {
+        "slug": "hakata",
+        "label": "博多",
+        "hasPublishedGuide": true
+      },
+      "suggestedRoute": "/areas/hakata",
+      "guideRoute": "/guide/area/hakata",
+      "action": "enrich_existing",
+      "intent": {
+        "isInquiryIntent": true,
+        "score": 45,
+        "reasons": [
+          "has_area",
+          "area_mens_esthe"
+        ]
+      },
+      "alreadyCovered": false,
+      "priority": "high"
+    },
+    {
+      "query": "横浜 メンズエステ",
+      "current": {
+        "clicks": 0,
+        "impressions": 38,
+        "ctr": 0,
+        "position": 70.65789473684211
+      },
+      "previous": {
+        "clicks": 0,
+        "impressions": 29,
+        "position": 68.86206896551724
+      },
+      "impressionsGrowthRate": 0.31,
+      "clicksDelta": 0,
+      "positionOpportunity": false,
+      "rising": true,
+      "score": 66.21379310344827,
+      "type": "area",
+      "area": {
+        "slug": "yokohama",
+        "label": "横浜",
+        "hasPublishedGuide": true
+      },
+      "suggestedRoute": "/areas/yokohama",
+      "guideRoute": "/guide/area/yokohama",
+      "action": "enrich_existing",
+      "intent": {
+        "isInquiryIntent": true,
+        "score": 45,
+        "reasons": [
+          "has_area",
+          "area_mens_esthe"
+        ]
+      },
+      "alreadyCovered": true,
+      "priority": "low"
+    },
+    {
+      "query": "京都メンズエステ野乃花",
+      "current": {
+        "clicks": 3,
+        "impressions": 30,
+        "ctr": 0.1,
+        "position": 8.766666666666666
+      },
+      "previous": {
+        "clicks": 2,
+        "impressions": 28,
+        "position": 9.285714285714286
+      },
+      "impressionsGrowthRate": 0.071,
+      "clicksDelta": 1,
+      "positionOpportunity": true,
+      "rising": false,
+      "score": 40.857142857142854,
+      "type": "area",
+      "area": {
+        "slug": "kyoto",
+        "label": "京都",
+        "hasPublishedGuide": true
+      },
+      "suggestedRoute": "/areas/kyoto",
+      "guideRoute": "/guide/area/kyoto",
+      "action": "enrich_existing",
+      "intent": {
+        "isInquiryIntent": true,
+        "score": 45,
+        "reasons": [
+          "has_area",
+          "area_mens_esthe"
+        ]
+      },
+      "alreadyCovered": false,
+      "priority": "medium"
+    }
+  ]
+}
