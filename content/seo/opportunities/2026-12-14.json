@@ -1,0 +1,203 @@
+{
+  "generatedAt": "2026-12-14T16:35:43.642Z",
+  "currentSnapshot": "content/seo/snapshots/2026-12-14.json",
+  "previousSnapshot": "content/seo/snapshots/2026-12-07.json",
+  "criteria": {
+    "minImpressions": 30,
+    "minGrowthRate": 0.3,
+    "minClicksGrowth": 2
+  },
+  "count": 5,
+  "opportunities": [
+    {
+      "query": "あむ エース 博多 メンエス",
+      "current": {
+        "clicks": 0,
+        "impressions": 129,
+        "ctr": 0,
+        "position": 7.534883720930233
+      },
+      "previous": {
+        "clicks": 0,
+        "impressions": 42,
+        "position": 7.523809523809524
+      },
+      "impressionsGrowthRate": 2.071,
+      "clicksDelta": 0,
+      "positionOpportunity": false,
+      "rising": true,
+      "score": 102.9,
+      "type": "area",
+      "area": {
+        "slug": "hakata",
+        "label": "博多",
+        "hasPublishedGuide": true
+      },
+      "suggestedRoute": "/areas/hakata",
+      "guideRoute": "/guide/area/hakata",
+      "action": "enrich_existing",
+      "intent": {
+        "isInquiryIntent": true,
+        "score": 45,
+        "reasons": [
+          "has_area",
+          "area_mens_esthe"
+        ]
+      },
+      "alreadyCovered": false,
+      "priority": "high"
+    },
+    {
+      "query": "新横浜 メンエス",
+      "current": {
+        "clicks": 0,
+        "impressions": 38,
+        "ctr": 0,
+        "position": 71.89473684210526
+      },
+      "previous": {
+        "clicks": 0,
+        "impressions": 12,
+        "position": 79
+      },
+      "impressionsGrowthRate": 2.167,
+      "clicksDelta": 0,
+      "positionOpportunity": false,
+      "rising": true,
+      "score": 93.8,
+      "type": "area",
+      "area": {
+        "slug": "yokohama",
+        "label": "横浜",
+        "hasPublishedGuide": true
+      },
+      "suggestedRoute": "/areas/yokohama",
+      "guideRoute": "/guide/area/yokohama",
+      "action": "enrich_existing",
+      "intent": {
+        "isInquiryIntent": true,
+        "score": 45,
+        "reasons": [
+          "has_area",
+          "area_mens_esthe"
+        ]
+      },
+      "alreadyCovered": false,
+      "priority": "high"
+    },
+    {
+      "query": "南浦和 メンエス",
+      "current": {
+        "clicks": 0,
+        "impressions": 36,
+        "ctr": 0,
+        "position": 42.80555555555556
+      },
+      "previous": {
+        "clicks": 0,
+        "impressions": 18,
+        "position": 38.833333333333336
+      },
+      "impressionsGrowthRate": 1,
+      "clicksDelta": 0,
+      "positionOpportunity": false,
+      "rising": true,
+      "score": 93.6,
+      "type": "area",
+      "area": {
+        "slug": "urawa",
+        "label": "浦和",
+        "hasPublishedGuide": true
+      },
+      "suggestedRoute": "/areas/urawa",
+      "guideRoute": "/guide/area/urawa",
+      "action": "enrich_existing",
+      "intent": {
+        "isInquiryIntent": true,
+        "score": 45,
+        "reasons": [
+          "has_area",
+          "area_mens_esthe"
+        ]
+      },
+      "alreadyCovered": false,
+      "priority": "high"
+    },
+    {
+      "query": "武蔵浦和 メンエス",
+      "current": {
+        "clicks": 0,
+        "impressions": 36,
+        "ctr": 0,
+        "position": 66.38888888888889
+      },
+      "previous": {
+        "clicks": 0,
+        "impressions": 18,
+        "position": 62.55555555555556
+      },
+      "impressionsGrowthRate": 1,
+      "clicksDelta": 0,
+      "positionOpportunity": false,
+      "rising": true,
+      "score": 93.6,
+      "type": "area",
+      "area": {
+        "slug": "urawa",
+        "label": "浦和",
+        "hasPublishedGuide": true
+      },
+      "suggestedRoute": "/areas/urawa",
+      "guideRoute": "/guide/area/urawa",
+      "action": "enrich_existing",
+      "intent": {
+        "isInquiryIntent": true,
+        "score": 45,
+        "reasons": [
+          "has_area",
+          "area_mens_esthe"
+        ]
+      },
+      "alreadyCovered": false,
+      "priority": "high"
+    },
+    {
+      "query": "千葉駅 メンエス",
+      "current": {
+        "clicks": 0,
+        "impressions": 34,
+        "ctr": 0,
+        "position": 69.29411764705883
+      },
+      "previous": {
+        "clicks": 0,
+        "impressions": 19,
+        "position": 62.421052631578945
+      },
+      "impressionsGrowthRate": 0.789,
+      "clicksDelta": 0,
+      "positionOpportunity": false,
+      "rising": true,
+      "score": 84.97894736842105,
+      "type": "area",
+      "area": {
+        "slug": "chiba",
+        "label": "千葉",
+        "hasPublishedGuide": true
+      },
+      "suggestedRoute": "/areas/chiba",
+      "guideRoute": "/guide/area/chiba",
+      "action": "enrich_existing",
+      "intent": {
+        "isInquiryIntent": true,
+        "score": 45,
+        "reasons": [
+          "has_area",
+          "area_mens_esthe"
+        ]
+      },
+      "alreadyCovered": false,
+      "priority": "high"
+    }
+  ]
+}
