@@ -1,0 +1,51 @@
+{
+  "generatedAt": "2026-12-21T08:05:30.595Z",
+  "currentSnapshot": "content/seo/snapshots/2026-12-21.json",
+  "previousSnapshot": "content/seo/snapshots/2026-12-14.json",
+  "criteria": {
+    "minImpressions": 30,
+    "minGrowthRate": 0.3,
+    "minClicksGrowth": 2
+  },
+  "count": 1,
+  "opportunities": [
+    {
+      "query": "大宮 メンエス",
+      "current": {
+        "clicks": 0,
+        "impressions": 40,
+        "ctr": 0,
+        "position": 59.65
+      },
+      "previous": {
+        "clicks": 0,
+        "impressions": 29,
+        "position": 63.827586206896555
+      },
+      "impressionsGrowthRate": 0.379,
+      "clicksDelta": 0,
+      "positionOpportunity": false,
+      "rising": true,
+      "score": 69.17241379310344,
+      "type": "area",
+      "area": {
+        "slug": "omiya",
+        "label": "大宮",
+        "hasPublishedGuide": true
+      },
+      "suggestedRoute": "/areas/omiya",
+      "guideRoute": "/guide/area/omiya",
+      "action": "enrich_existing",
+      "intent": {
+        "isInquiryIntent": true,
+        "score": 45,
+        "reasons": [
+          "has_area",
+          "area_mens_esthe"
+        ]
+      },
+      "alreadyCovered": false,
+      "priority": "high"
+    }
+  ]
+}
