@@ -1,0 +1,127 @@
+{
+  "generatedAt": "2026-12-28T09:01:28.104Z",
+  "currentSnapshot": "content/seo/snapshots/2026-12-28.json",
+  "previousSnapshot": "content/seo/snapshots/2026-12-21.json",
+  "criteria": {
+    "minImpressions": 30,
+    "minGrowthRate": 0.3,
+    "minClicksGrowth": 2
+  },
+  "count": 3,
+  "opportunities": [
+    {
+      "query": "大宮メンズエステ bunnys tokyo",
+      "current": {
+        "clicks": 7,
+        "impressions": 42,
+        "ctr": 0.16666666666666666,
+        "position": 4.666666666666666
+      },
+      "previous": {
+        "clicks": 4,
+        "impressions": 15,
+        "position": 3.8666666666666667
+      },
+      "impressionsGrowthRate": 1.8,
+      "clicksDelta": 3,
+      "positionOpportunity": false,
+      "rising": true,
+      "score": 109.2,
+      "type": "area",
+      "area": {
+        "slug": "omiya",
+        "label": "大宮",
+        "hasPublishedGuide": true
+      },
+      "suggestedRoute": "/areas/omiya",
+      "guideRoute": "/guide/area/omiya",
+      "action": "enrich_existing",
+      "intent": {
+        "isInquiryIntent": true,
+        "score": 45,
+        "reasons": [
+          "has_area",
+          "area_mens_esthe"
+        ]
+      },
+      "alreadyCovered": false,
+      "priority": "high"
+    },
+    {
+      "query": "浦和 メンエス",
+      "current": {
+        "clicks": 0,
+        "impressions": 34,
+        "ctr": 0,
+        "position": 61.088235294117645
+      },
+      "previous": {
+        "clicks": 0,
+        "impressions": 25,
+        "position": 70.96
+      },
+      "impressionsGrowthRate": 0.36,
+      "clicksDelta": 0,
+      "positionOpportunity": false,
+      "rising": true,
+      "score": 67.8,
+      "type": "area",
+      "area": {
+        "slug": "urawa",
+        "label": "浦和",
+        "hasPublishedGuide": true
+      },
+      "suggestedRoute": "/areas/urawa",
+      "guideRoute": "/guide/area/urawa",
+      "action": "enrich_existing",
+      "intent": {
+        "isInquiryIntent": true,
+        "score": 45,
+        "reasons": [
+          "has_area",
+          "area_mens_esthe"
+        ]
+      },
+      "alreadyCovered": false,
+      "priority": "high"
+    },
+    {
+      "query": "浦和駅 メンエス",
+      "current": {
+        "clicks": 0,
+        "impressions": 32,
+        "ctr": 0,
+        "position": 58.65625
+      },
+      "previous": {
+        "clicks": 0,
+        "impressions": 24,
+        "position": 66.66666666666667
+      },
+      "impressionsGrowthRate": 0.333,
+      "clicksDelta": 0,
+      "positionOpportunity": false,
+      "rising": true,
+      "score": 66.53333333333333,
+      "type": "area",
+      "area": {
+        "slug": "urawa",
+        "label": "浦和",
+        "hasPublishedGuide": true
+      },
+      "suggestedRoute": "/areas/urawa",
+      "guideRoute": "/guide/area/urawa",
+      "action": "enrich_existing",
+      "intent": {
+        "isInquiryIntent": true,
+        "score": 45,
+        "reasons": [
+          "has_area",
+          "area_mens_esthe"
+        ]
+      },
+      "alreadyCovered": false,
+      "priority": "high"
+    }
+  ]
+}
